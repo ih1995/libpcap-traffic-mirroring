@@ -1,3 +1,28 @@
+/*
+ * Project        : libpcap-traffic-mirroring
+ * File           : libpcap-traffic-mirroring.c
+ *
+ * Description    :
+ *   A lightweight Layer‑2 traffic mirroring tool based on libpcap and
+ *   raw packet sockets. It captures Ethernet frames from an ingress
+ *   interface, rewrites L2 headers, and mirrors traffic to a target
+ *   interface with minimal latency.
+ *
+ * Author         : Iman Homayouni
+ * Repository     : https://gitlab.homayouni.info/
+ * Contact        : iman@homayouni.info
+ *
+ * Version        : v2
+ * Last Update    : Thu, 18 Dec 2025
+ *
+ * Notes          :
+ *   - Requires root privileges.
+ *   - Designed for passive monitoring, traffic analysis, and IDS feeding.
+ *   - Review and validate before production deployment.
+ *
+ * License        : This Project is licensed under the GNU General Public License v3.0 (GPL‑3.0).
+*/
+
 #include <pcap.h>
 #include <stdio.h>
 #include <stdlib.h>
